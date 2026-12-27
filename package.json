@@ -1,0 +1,19 @@
+{
+  "name": "playwright-e2e-api-harness",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Browser and REST tests for an isolated operations dashboard.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node app/server.mjs",
+    "test": "playwright test",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "24.19.5",
+    "typescript": "7.1.2"
+  }
+}
