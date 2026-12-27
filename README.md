@@ -51,4 +51,4 @@ npm run report
 
 To publish successful reports, select **GitHub Actions** as the Pages source and set the repository Actions variable `PUBLISH_REPORT` to `true`. The next successful push to `main` publishes the HTML report. The deployment job links to it. Pull requests never publish.
 
-[Riley Lenahan](https://lenahan.systems) · [GitHub](https://github.com/rillenahan1234)
+[Riley Lenahan](https://rillenahan1234.github.io/lenahan-systems/) · [GitHub](https://github.com/rillenahan1234)
